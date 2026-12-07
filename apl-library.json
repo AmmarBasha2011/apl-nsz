@@ -2,7 +2,7 @@
   "name": "nsz",
   "package": "nsz",
   "version": "1.0.0",
-  "title": "مكتبة nsz — مكتبة nsz للغة APL للغة APL",
+  "title": "مكتبة nsz للغة APL",
   "description": "مكتبة nsz للغة APL. كلمات عربية للغة APL تلف حزمة nsz.",
   "entry": "nsz_funcs.py",
   "license": "PSF-2.0",
